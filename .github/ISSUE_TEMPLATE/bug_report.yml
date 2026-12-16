@@ -1,0 +1,22 @@
+name: Bug Report
+description: Report a bug in stove_safety, stove_pid, stove_controller, or build/CI
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - stove_safety (Thermal / ZCD Watchdog)
+        - stove_pid (Temperature Loop)
+        - stove_controller (Dual-Zone State Machine)
+        - triac_core submodule / CMake / CI
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & Steps to Reproduce
+    validations:
+      required: true

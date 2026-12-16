@@ -1,0 +1,13 @@
+build/
+build_*/
+cmake-build-*/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store

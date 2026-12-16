@@ -1,0 +1,17 @@
+name: Feature Request
+description: Propose a new sensor driver, UI/connectivity feature, or safety enhancement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Feature Description & Use Case
+    validations:
+      required: true
+
+  - type: textarea
+    id: design
+    attributes:
+      label: Proposed Architecture / Hardware Interface
+    validations:
+      required: true
